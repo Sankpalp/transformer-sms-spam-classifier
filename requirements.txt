@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────
+#  SMS Spam Transformer — Local Environment (RTX 5050, CUDA 12.8)
+# ─────────────────────────────────────────────────────────────────
+#
+#  IMPORTANT: Install PyTorch FIRST using the special CUDA 12.8 URL:
+#
+#    pip install torch torchvision torchaudio \
+#        --index-url https://download.pytorch.org/whl/cu128
+#
+#  Then install everything below:
+#    pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────
+
+# Core scientific stack
+numpy>=1.26.0
+scipy>=1.12.0
+
+# ML utilities
+scikit-learn>=1.4.0
+
+# Visualisation
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Jupyter
+jupyterlab>=4.1.0
+notebook>=7.1.0
+ipywidgets>=8.1.0
+
+# Progress bars (optional but handy)
+tqdm>=4.66.0
